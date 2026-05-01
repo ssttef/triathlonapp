@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "IrJ7mW3ZrWI=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\steffgrati\\source\\repos\\Triathlon\\Triathlon\\TriathlonApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\steffgrati\\.nuget\\packages\\newtonsoft.json\\13.0.4\\newtonsoft.json.13.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}
